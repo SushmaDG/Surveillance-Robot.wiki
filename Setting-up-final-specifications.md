@@ -2,8 +2,7 @@
 
 **Size and weight**
 
-* External dimensions (LxBxH)  : 600 x 500 x 300mm or smaller
-* Internal storage dimensions      : 250 x 100 x 80mm
+* External dimensions (LxBxH)  : 460 x 380 x 180mm
 * Number of wheels                   :4
 * Weight               : 15.5kg
 * Ground clearance     : 100 mm
