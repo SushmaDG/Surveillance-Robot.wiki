@@ -153,7 +153,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***IMU Sensor***
 
-* GY-85  Sensor Modules 9 Axis Sensor Module
+* GY-87  Sensor Modules 9 Axis Sensor Module
 
 |Parameters|Value|
 |----------|-----|
