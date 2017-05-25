@@ -1,4 +1,4 @@
-**PCB Layout**
+**PCB Board Layout**
 
 The PCB layout for the schematic is
 
