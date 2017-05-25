@@ -39,13 +39,9 @@ Design and build an autonomous surveillance robot for outdoor, all terrain appli
 ### 7. Project work plan
 |Phase of the project|Activities|OUTPUT/TARGET|
 |--------------------|----------|-------------|
-|Phase 1: |Planning|Mission statements
-                      * Articulation of market opportunity
-                      * Define market segments
-                      * Product platform and architecture
-                      * Assessment of new technologies
-                      * Identification of production constraints
-                     *  Setting supply chain constraints|
+|Phase 1: |Planning|* Mission statements * Articulation of market opportunity * Define market segments
+* Product platform and architecture * Assessment of new technologies* Identification of production constraints
+* Setting supply chain constraints|
 
 |Phase 2:|Concept development ||
 |Phase 3:|System level design||
