@@ -10,6 +10,7 @@
 |Power supply|Lithium ion battery|Lipo battery|Lead acid battery|
 |State estimation|GPS|Wheel encoders|A monocular camera|
 |Localization/Position sensor|Incremental wheel encoders|Incremental wheel encoders|GPS and orientation sensor(AHRS)|
+|Mapping sensor|GLM100C|Microsoft Xbox 360 Kinect sensor|Laser range sensor|
 |Processor|Cubieboard4|Raspberry pi 3|Beaglebone black|
 |Microcontroller|ATmega328p|ATmega2560|ATmega1280|
 |Actuators|Brushless motors|Geared dc motors|DC motors|
