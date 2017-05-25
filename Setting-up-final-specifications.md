@@ -214,6 +214,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Rotary encoder***
 * 3 pin connector
+
 |Parameters|Value|
 |----------|-----|
 |Resolution|30|
