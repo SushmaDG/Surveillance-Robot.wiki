@@ -98,17 +98,17 @@
 
 ##References
 
-[Appendix A: Individual Contributions](Appendix-A-Individual-Contributions)
+[Appendix A Individual Contributions](Appendix-A-Individual-Contributions)
 
-[Appendix B: Packaging](Appendix-B:-Packaging)
+[Appendix B Packaging](Appendix-B-Packaging)
 
-[Appendix C: Schematic](Appendix-C:-Schematic)
+[Appendix C Schematic](Appendix-C-Schematic)
 
-[Appendix D: PCB Layout Top and Bottom Copper](Appendix-A:-PCB-Layout-Top-and-Bottom-Copper)
+[Appendix D PCB Layout Top and Bottom Copper](Appendix-A-PCB-Layout-Top-and-Bottom-Copper)
 
-[Appendix E: Parts List Spreadsheet (BOM)](Appendix-B:-Parts-List-Spreadsheet-(BOM))
+[Appendix E Parts List Spreadsheet (BOM)](Appendix-B-Parts-List-Spreadsheet-(BOM))
 
-[Appendix F: Software Listing](Appendix-C:-Software-Listing)
+[Appendix F Software Listing](Appendix-C-Software-Listing)
 
-[Appendix G: User manual](Appendix-C:-User-manual)
+[Appendix G User manual](Appendix-C-User-manual)
 
