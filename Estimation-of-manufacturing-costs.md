@@ -20,7 +20,7 @@ The cost estimation for the manufactured parts are:
 |Angle brackets| Light metals| |
 |T-nuts for aluminium extrusion|Light metals| |
 |Raspberry pi camera module|robokits.co.in(http://robokits.co.in/sensors/raspberry-pi-camera-module-with-cable-5mp)| 1960 |
-|Linear bearing|Asian Hardware|400|
+|Ball bearing|Asian Hardware|400|
 |Camera case|amazon.in|350|
 |Screw terminal| Asian hardware| 200|
 
