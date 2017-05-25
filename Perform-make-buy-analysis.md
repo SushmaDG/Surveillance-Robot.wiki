@@ -1,26 +1,21 @@
 ## Make
 
-**Bot chassis**
+**Shaft for mounting wheels to the motors **
 
-The robot chassis is manufactured according to required dimensions and raw material for this is taken from market.
+A mild steel shaft is used for mounting wheels to the motors. The machining of the four shafts according to the required length and diameter is done in Lathe machine.
 
-**Optical Encoder**
-
-According to dimension of wheel hub, the  optical encoder is 3 D printed
-
-**Clamps**
-
-They are manufactured according to dimensions of motor.
-
-**Casing for circuit**
-
-According to the dimensions of the processor, controller board and drivers casing is made along with provisions for peripherals.
-
-**PCB circuit board**
-
-Circuit is build using the components which else is required for our project
+**Acrylic cladding and block for housing the ball bearings**
 
 
+**Motor clamps**
+
+
+
+**Gears**
+
+
+
+**PCB Shield**
 
 
 <div class="page-break"></div>
@@ -39,19 +34,19 @@ Cost: 1000INR/wheel
 
 Quantity:1
 
-The Li-po battery 20Ah is bought online.
+12v Li-po battery is borrowed from the department.
 
 **Battery Charger(Dynam Supermate)**
 
 Provided by department
 
-**Micro Controller:ATmega328p**
+**Micro Controller: ArduinoMega 2560**
 
 Quantity:1
 
 Micro controller is readily available in market which will meet our required specifications.
 
-Cost:500INR
+Cost:900INR
 
 **Processor: Raspberry pi 3**
 
@@ -61,7 +56,7 @@ Raspberry Pi 3 Model B 64Bit Quad Core with Wi-Fi and BLE is bought online.
 
 Cost:3317.50
 
-**Motor:Brush-less DC motor**
+**Motor:12v DC Tauren Geared motors**
 
 Quantity:4
 
@@ -70,52 +65,41 @@ Motor is taken in market according to required specifications like torque, RPM e
 
 <div class="page-break"></div>
 
-**Bluetooth**
 
-Quantity:4
-
-Is bought online.
-
-
-**Motor driver: Dual DC motor driver 20A**
+**Motor driver: Dual channel DC motor driver 13A**
 
 Quantity:2
 
-It is ideal for application where two motors are required for up to 20 Amperes of current during startup and during normal operations and is bought online.
+It is ideal for application where two motors are required for up to 13 Amperes of current during startup and during normal operations and is bought online.
 
-Cost:700INR/driver
+Cost: 1800 INR/driver
 
+**IMU Sensor(GY 87)**
 
-
-**PTZ Camera**
-
+GY 87 sensor is bought online
 Quantity:1
 
-**IMU Sensor(GY 85)**
+**Microsoft Kinect Xbox 360**
 
-GY 85 sensor is bought online
-Quantity:1
+Quantity: 1
 
-**Range Sensor: GLM 100C**
-
-Quantity:1
-Provided by the department
+Borrowed from EC department
 
 **Fasteners: Nut and bolts**
 
 Purchased according to dimensions.
 
-**Voltage step down circuit**
+**Raspberry pi camera module**
 
-Quantity:1  
-Bought Online
+Quantity: 1
 
-**Stepper motor**
+It is bought online.
 
-Quantity:2  
-Bought Online
+**Raspberry pi camera case**
 
+Quantity:1
 
+The casing for the camera is bought online.
 
 **Other electronics Components**
 Components are purchased in local market and some are bought online
