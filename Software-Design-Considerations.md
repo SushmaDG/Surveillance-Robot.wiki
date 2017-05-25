@@ -22,6 +22,8 @@ The design consideration for the product should reflect the ultimate goals and e
 
 1. Performance
 
+1. Portability
 
+1. Scalability
 
 
