@@ -13,7 +13,7 @@
 
 |SL.No.|Needs|Metric|Units|
 |------|-----|------|-----|
-|01|External dimensions (LxBxH)|600 x 500 x 300 or smaller|mm|
+|01|External dimensions (LxBxH)|600 x 500 x 300|mm|
 |02|Internal storage dimensions |250 x 100 x 80|mm|
 |03|Weight|<=20|kg|
 |04|Ground clearance|<=100|mm|
