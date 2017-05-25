@@ -78,8 +78,6 @@
 
 1. [Piece production processes](Piece-production-processes)
 
-1. [Design of Tooling](Design-of-Tooling)
-
 1. [Quality assurance processes](Quality-assurance-processes)
 
 1. [Test procedures and test reports](Test-procedures-and-test-reports)
