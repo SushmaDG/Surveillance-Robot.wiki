@@ -5,7 +5,7 @@
 * External dimensions (LxBxH)  : 600 x 500 x 300mm or smaller
 * Internal storage dimensions      : 250 x 100 x 80mm
 * Number of wheels                   :4
-* Weight               : 20 kg or lesser
+* Weight               : 15.5kg
 * Ground clearance     : 100 mm
 
 
@@ -29,7 +29,7 @@
 * Control modes                           : Open loop motor driver commands, wheel velocity commands  
 * Feedback                                : Optical encoders
 * Drivers and API’s                      : 2-channel Motor driver
-* Communication                         : Wi-Fi antenna( robot continuously communicates with operator)
+* Communication                         : Wi-Fi ( robot continuously communicates with operator)
 
 
 **Processor**
@@ -52,7 +52,6 @@
 * It should be designed following the wiring standards.
 
 
-<div class="page-break"></div>
 
 
 ### Processor
