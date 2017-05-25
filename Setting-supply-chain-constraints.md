@@ -11,4 +11,7 @@
 |Dual motor driver|robu.in|2|
 |ATmega328p micro-controller|Robokits.co.in|1|
 |Raspberry pi camera module|amazon.in|1|
+|Aluminium studs| Asian hardware| 8 |
+|Linear bearings| Asian Hardware| 4 |
+|Rotary encoders| robokits.co.in| 4 |
 
