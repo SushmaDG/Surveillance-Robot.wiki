@@ -13,10 +13,41 @@ CONTENTS:
 
 ### 2. PROBLEM STATEMENT
 Design and build an autonomous surveillance robot for outdoor, all terrain application. It should be able to detect the intruder and send continuous data to the user to monitor the given environment.
-### 2.
-### 2.
-### 2.
 
+### 3. Project objectives
 
+*The surveillance robot should be built for outdoor environment and all terrain condition.
+*It should be autonomous and hence be able to travel in the given field by mapping and localizing itself.
+*It should provide the visual data of the environment continuously and one should be able to access the data with minimum possible delay.
 
+### 4. Desired impact and outcome of the project
+
+*The project provides an extendable platform which is developed with various features as per the objectives and further it can be developed for any specific applications. 
+*Since the surveillance robot is extensively used in the tactic fields, it positively affects areas of defense and security. This acts as a vigilance device that monitors the behavior of the surroundings.
+
+### 5. Risk management plan
+*Since the system demands high input power, the selection of the power source, power management and distribution should be carefully carried on. 
+*As it should be built for outdoor environment and all terrain application, the mechanism should be tough and adaptable to critical environmental condition. 
+*In order to overcome such issues, proper calculations should be made to have pre knowledge about the center of gravity, possible angle of inclination etc while choosing the suitable design. Also, it should be tested for its performance in various conditions repeatedly to avoid any further problems
+
+### 6. Project key stakeholders
+*  Sushma D.G  -Team Leader
+*  Karthik S  - Spokesperson
+*  Pooja Bhat – HR Management
+*  Manikanta & Nandakumari – Chief Engineers
+
+### 7. Project work plan
+|Phase of the project|Activities|OUTPUT/TARGET|
+|--------------------|----------|-------------|
+|Phase 1: |Planning|Mission statements
+                      * Articulation of market opportunity
+                      * Define market segments
+                      * Product platform and architecture
+                      * Assessment of new technologies
+                      * Identification of production constraints
+                     *  Setting supply chain constraints|
+
+|Phase 2:|Concept development ||
+|Phase 3:|System level design||
+|Phase 4:|Detailed design||
 
