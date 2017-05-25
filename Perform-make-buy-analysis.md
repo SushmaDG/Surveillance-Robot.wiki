@@ -1,6 +1,6 @@
 ## Make
 
-**Shaft for mounting wheels to the motors **
+**Shaft for mounting wheels to the motors**
 
 A mild steel shaft is used for mounting wheels to the motors. The machining of the four shafts according to the required length and diameter is done in Lathe machine.
 
@@ -102,4 +102,5 @@ Quantity:1
 The casing for the camera is bought online.
 
 **Other electronics Components**
+
 Components are purchased in local market and some are bought online
