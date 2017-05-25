@@ -92,8 +92,6 @@
 
 [Component specification](Component-specification)
 
-[Component testing](Component-testing)
-
 ## References
 
 [Appendix A Individual Contributions](Appendix-A-Individual-Contributions)
