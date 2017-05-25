@@ -1,13 +1,5 @@
 The cost estimation for the manufactured parts are:
 
-|Part |Manufacturing method|Cost|
-|-----|---------------------|----|
-|Shaft for mounting motor to the wheels|Lathe machine|520|
-|Acrylic block for housing the bearings, acrylic cladding |Laser cutting|2340|
-|Motor clamp|Shear machine|500|
-|Gears |3D print| 2000|
-
-
 |Components|Quantity|Cost(INR)|
 |----------|--------|----|
 |Shaft for mounting motor to the wheels|4|520|
