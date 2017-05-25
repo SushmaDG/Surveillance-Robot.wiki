@@ -13,6 +13,6 @@
 |11. |Raspberry pi camera module|amazon.in(http://robokits.co.in/sensors/raspberry-pi-camera-module-with-cable-5mp)|1|
 |12. |Raspberry pi camera case|amazon.in (http://www.amazon.in/Raspberry-Pi-Camera-Case-Transparent/dp/B00IJZJKK4?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=2fdda25d-49b5-49f2-a3e7-11ec1ab0b60e)| 1 |
 |13. |Aluminium studs| Asian hardware| 8 |
-|14. |Linear bearings| Asian Hardware| 4 |
+|14. |Ball bearings| Asian Hardware| 4 |
 |15. |Rotary encoders| robokits.co.in(http://robokits.co.in/sensors/encoders/rotary-encoder)| 4 |
 
