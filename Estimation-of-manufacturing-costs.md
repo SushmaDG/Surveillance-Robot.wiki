@@ -1,3 +1,13 @@
+The cost estimation for the manufactured parts are:
+
+|Part |Method of manufacture|Cost|
+|-----|---------------------|----|
+|Shaft for mounting motor to the wheels|Lathe machine|520|
+|Acrylic block for housing the bearings, acrylic cladding |Laser cutting|2340|
+|Motor clamp|Shear machine|500|
+|Gears |3D print| 2000|
+
+
 |Components|Supplier|Cost(INR)|
 |----------|--------|----|
 |Raspberry pi 3 |Robokits.co.in(http://robokits.co.in/raspberry-pi/raspberry-pi-3-model-b-64bit-quad-core-with-wifi-and-ble)|3317.50 |
@@ -11,6 +21,7 @@
 |T-nuts for aluminium extrusion|Light metals| |
 |Raspberry pi camera module|robokits.co.in(http://robokits.co.in/sensors/raspberry-pi-camera-module-with-cable-5mp)| 1960 |
 |Linear bearing|Asian Hardware|400|
+|Camera case|amazon.in|350|
 
 
 
