@@ -92,8 +92,6 @@
 
 [Component specification](Component-specification)
 
-[Component testing](Component-testing)
-
 
 ## References
 
