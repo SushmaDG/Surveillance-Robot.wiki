@@ -27,7 +27,7 @@
 **Interfacing and communication**
 
 * Control modes                           : Open loop motor driver commands, wheel velocity commands  
-* Feedback                                : Optical encoders
+* Feedback                                : Rotary encoders
 * Drivers and API’s                      : 2-channel Motor driver
 * Communication                         : Wi-Fi ( robot continuously communicates with operator)
 
@@ -192,5 +192,14 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Sensor***
 
+* Microsoft Xbox 360 Kinect Sensor	
+
+|Parameters|Value|
+|----------|-----|
+|Frame rate |30 FPS|
+|Viewing angle|	43° vertical by 57° horizontal field of view|
+|Resolution|1080|
+|Weight|1.4kg|
+|Depth sensing|512 x 424mm|
 
 
