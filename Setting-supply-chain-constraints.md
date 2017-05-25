@@ -15,4 +15,5 @@
 |13. |Aluminium studs| Asian hardware| 8 |
 |14. |Ball bearings| Asian Hardware| 4 |
 |15. |Rotary encoders| robokits.co.in(http://robokits.co.in/sensors/encoders/rotary-encoder)| 4 |
+|16. |IMU sensor-GY87|robu.in (https://robu.in/product/mpu6050hmc5883lbmp180-10dof-3-axis-gyro-3-axis-acceleration-3-axis-magnetic-field-air-pres/)| 1 |
 
