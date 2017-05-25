@@ -16,19 +16,19 @@ Design and build an autonomous surveillance robot for outdoor, all terrain appli
 
 ### 3. Project objectives
 
-*The surveillance robot should be built for outdoor environment and all terrain condition.
-*It should be autonomous and hence be able to travel in the given field by mapping and localizing itself.
-*It should provide the visual data of the environment continuously and one should be able to access the data with minimum possible delay.
+* The surveillance robot should be built for outdoor environment and all terrain condition.
+* It should be autonomous and hence be able to travel in the given field by mapping and localizing itself.
+* It should provide the visual data of the environment continuously and one should be able to access the data with minimum possible delay.
 
 ### 4. Desired impact and outcome of the project
 
-*The project provides an extendable platform which is developed with various features as per the objectives and further it can be developed for any specific applications. 
-*Since the surveillance robot is extensively used in the tactic fields, it positively affects areas of defense and security. This acts as a vigilance device that monitors the behavior of the surroundings.
+* The project provides an extendable platform which is developed with various features as per the objectives and further it can be developed for any specific applications. 
+* Since the surveillance robot is extensively used in the tactic fields, it positively affects areas of defense and security. This acts as a vigilance device that monitors the behavior of the surroundings.
 
 ### 5. Risk management plan
-*Since the system demands high input power, the selection of the power source, power management and distribution should be carefully carried on. 
-*As it should be built for outdoor environment and all terrain application, the mechanism should be tough and adaptable to critical environmental condition. 
-*In order to overcome such issues, proper calculations should be made to have pre knowledge about the center of gravity, possible angle of inclination etc while choosing the suitable design. Also, it should be tested for its performance in various conditions repeatedly to avoid any further problems
+* Since the system demands high input power, the selection of the power source, power management and distribution should be carefully carried on. 
+* As it should be built for outdoor environment and all terrain application, the mechanism should be tough and adaptable to critical environmental condition. 
+* In order to overcome such issues, proper calculations should be made to have pre knowledge about the center of gravity, possible angle of inclination etc while choosing the suitable design. Also, it should be tested for its performance in various conditions repeatedly to avoid any further problems
 
 ### 6. Project key stakeholders
 *  Sushma D.G  -Team Leader
