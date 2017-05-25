@@ -178,13 +178,13 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Motor Driver***
 
-* DUAL DC MOTOR DRIVER 20 A
+* DUAL DC MOTOR DRIVER 13A
 
 |Parameters|Value|
 |----------|-----|
-|Voltage|6 V-18 V|
-|Current|20 A|
-|Maximum Peak Current|50 A|
+|Voltage|5-25V|
+|Current|13 A|
+|Maximum Peak Current|30 A|
 |number of motors|2|
 
 
@@ -192,22 +192,5 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Sensor***
 
-* Laser range finder GLM 100C
-
-|Parameters|Value|
-|----------|-----|
-|Measuring Range|0.05-100 m|
-|Accuracy| ± 1.5 mm|
-|Rated voltage|3.7 V|
-|Capacity|1.25 Ah|
-|Measurement per battery charge|25,000|
-|Weight|approx 0.14 Kg|
-|Dimensions|51 x 111 x 30 mm|
-|Data transfer|Measures|
-|Bluetooth®|Bluetooth® 4.0|
-|Micro USB cable|USB 2.0|
-|Charging voltage|5.0 V|
-|Charging current|500 mA|
-|Dust and splash protection|IP54|
 
 
