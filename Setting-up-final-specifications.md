@@ -11,16 +11,16 @@
 
 **Speed and performance**
 
-* Speed in rpm               : 150 rpm
+* Speed in rpm               : 100 
 * Maximum obstacle height    : 100mm
 
 
 **Battery and power system**
 
-* Power supply                            : 24 V
+* Power supply                            : 12 V
 * Battery type                            : Li-po
-* Voltage                        : 24 V
-* Current                           : 20A per motor channel
+* Voltage                        : 12 V
+* Current                           : 13A per motor channel
 
 
 
@@ -164,16 +164,16 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Motor***
 
-* 24 V BRUSHLESS DC MOTOR
+* 12v DC Tauren Gear Motor
 
 |Parameters|Value|
 |----------|-----|
-|Rated voltage|24|
-|Rated Speed|1000 RPM|
+|Rated voltage|12V|
+|Rated Speed|100 RPM|
 |Rated Torque|16.05 Kg-Cm|
 |Peak Torque|40.10 Kg-Cm|
 |Peak Current|24.3 A|
-|Weight|2 Kg|
+|Weight|0.5Kg|
 |Length|140 mm|
 
 ***Motor Driver***
@@ -210,11 +210,4 @@ As per the target specifications, from the above list of processors, Raspberry p
 |Charging current|500 mA|
 |Dust and splash protection|IP54|
 
-***Bluethooth Tag***
 
-|Parameters|Value|
-|----------|-----|
-|Weight|9 g|
-|Dimensions|5.2 x 1.1 x 3.1 cm|
-|Battery|Lithium_cr2032|
-|life|6 Month|
