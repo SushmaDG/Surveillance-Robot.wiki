@@ -1,4 +1,4 @@
-CONTENTS: 
+### CONTENTS: 
 1.	Background
 2.	Problem statement
 3.	Project objectives
@@ -37,13 +37,49 @@ Design and build an autonomous surveillance robot for outdoor, all terrain appli
 *  Manikanta & Nandakumari – Chief Engineers
 
 ### 7. Project work plan
-|Phase of the project|Activities|OUTPUT/TARGET|
-|--------------------|----------|-------------|
-|Phase 1: |Planning|* Mission statements * Articulation of market opportunity * Define market segments
-* Product platform and architecture * Assessment of new technologies* Identification of production constraints
-* Setting supply chain constraints|
 
-|Phase 2:|Concept development ||
-|Phase 3:|System level design||
-|Phase 4:|Detailed design||
+### Phase 1 - Planning
+* Mission statements
+* Articulation of market opportunity
+* Define market segments
+* Product platform and architecture
+* Assessment of new technologies
+* Identification of production constraints
+* Setting supply chain constraints
+
+### Phase 2 - Concept development 
+
+* List of customer needs
+* Identification of lead users
+* Identification of competitive products
+* Target specifications
+* Investigation of feasibility of product concepts
+* Development of industrial design concepts
+* Build and test experimental prototypes
+* Setting up final specifications
+* Estimation of manufacturing costs
+* Assessment of production feasibility
+
+### Phase 3 - System level design
+
+* Develop plans for production options and extended
+* Product family if required
+* Generate alternative product architectures
+* Define major subsystems and interfaces
+* Refine industrial design
+* Identify suppliers for key components
+* Perform make-by analysis
+* Define final assembly scheme
+
+### Phase 4 - Detailed design
+
+* Develop marketing plan
+* Design for X
+* Define part geometry
+* Choose materials
+* Assign tolerances
+* Complete industrial design control documentation
+* Define piece production processes 
+* Design tooling
+* Define quality assurance processes
 
