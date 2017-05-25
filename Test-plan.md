@@ -25,7 +25,6 @@ The V model is used as a reference for testing and the tests are carried out in
 |11.|Battery|Provide power input to all the components as per the requirement|
 |12.|PCB |Provide integration of all the electronic components with safety circuits|
 |13.|IMU sensor|Provide proper orientation of the robot|
-|14.|Universal Battery Elementary Circuit |Effective voltage step down as per power requirements.|
 
 **Component level  test**
 
@@ -43,7 +42,7 @@ The V model is used as a reference for testing and the tests are carried out in
 |10.|Battery|It is tested for its power output using multimeter|Power supply: 12V|
 |11.|PCB |Continuity test|Track width should withstand 5A current and voltage of 12V|
 |12.|IMU sensor|The output is checked against the expected result in different orientations.|The error in position and orientation should not affect the overall performance of the robot. |
-|13.|Universal Battery Elementary Circuit (UBEC)|The stepped down voltage is checked using multimeter|Step down from 12V to 5V|
+
 
 **System integration test:**
 
