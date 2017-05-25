@@ -11,7 +11,7 @@ to maximum period of time.
 
 1. Robustness: The software designed should be robust so that it is able to function under stress and any unpredictable conditions.
 
-1. Performance
+1. Performance: The software designed should perform its functions efficiently.
 
 
 
