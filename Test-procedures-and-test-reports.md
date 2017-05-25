@@ -12,19 +12,6 @@ METHOD:
 RESULT:
 -   3-axis gyroscope, 3-axis accelerometer and magnetometer readings are checked.
 
-### Ultrasonic sensor
-
-METHOD:
-- HSCR 04 is connected to Raspberry PI as shown in the figure
-
-![uss](https://cloud.githubusercontent.com/assets/22270285/23054599/e53d13c2-f506-11e6-993d-f2c4f17fae75.png)
-
-  
-- Import the Python GPIO library, import our time library (so we make our Pi wait between steps )
-- Python script is executed
-
-RESULT:
-- The sensor will settle for  few seconds, and the distance is measured.
 
 ### Raspberry pi camera module
 
