@@ -203,3 +203,17 @@ As per the target specifications, from the above list of processors, Raspberry p
 |Depth sensing|512 x 424mm|
 
 
+***Raspberry Pi camera module***
+
+|Parameters|Value|
+|----------|-----|
+|Weight|32 g|
+|Resolution|1080p|
+|Pixels|8Mp|
+|Dimension|250*240*90mm|
+
+***Rotary encoder***
+* 3 pin connector
+|Parameters|Value|
+|----------|-----|
+|Resolution|30|
