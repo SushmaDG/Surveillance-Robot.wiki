@@ -8,21 +8,25 @@ The cost estimation for the manufactured parts are:
 |Gears |3D print| 2000|
 
 
-|Components|Supplier|Cost(INR)|
+|Components|Quantity|Cost(INR)|
 |----------|--------|----|
-|Raspberry pi 3 |Robokits.co.in(http://robokits.co.in/raspberry-pi/raspberry-pi-3-model-b-64bit-quad-core-with-wifi-and-ble)|3317.50 |
-|IMU SENSOR- GY-87|robu.in(https://robu.in/product/mpu6050hmc5883lbmp180-10dof-3-axis-gyro-3-axis-acceleration-3-axis-magnetic-field-air-pres/)|990 |
-|12v DC Tauren geared motors|robokits.co.in(http://robokits.co.in/motors/dc-geared-motors/mega-torque-planetary-dc-geared-motor-250w-300rpm-18vdc)|6800 |
-|Dual motor dc driver|robokits.co.in(http://robokits.co.in/motor-drives/dual-dc-motor-driver-20a)|700|
-|Pneumatic wheels|SP road, Bangalore|1000/wheel|
-|Arduino Mega2560|Robokits.co.in|900|
-|T-slot Aluminium extrusion(30 x 30mm)|Light metals | |
-|Angle brackets| Light metals| |
-|T-nuts for aluminium extrusion|Light metals| |
-|Raspberry pi camera module|robokits.co.in(http://robokits.co.in/sensors/raspberry-pi-camera-module-with-cable-5mp)| 1960 |
-|Ball bearing|Asian Hardware|400|
-|Camera case|amazon.in|350|
-|Screw terminal| Asian hardware| 200|
+|Shaft for mounting motor to the wheels|4|520|
+|Acrylic block for housing the bearings, acrylic cladding |-|2340|
+|Motor clamp|4|500|
+|Gears |8| 2000|
+|Raspberry pi 3 |1|3317.50 |
+|IMU SENSOR- GY-87|1|990 |
+|12v DC Tauren geared motors|4|6800 |
+|Dual motor dc driver|2|700|
+|Pneumatic wheels|4|1000/wheel|
+|Arduino Mega2560|1|900|
+|T-slot Aluminium extrusion(30 x 30mm)| | |
+|Angle brackets| 30| |
+|T-nuts for aluminium extrusion|150| |
+|Raspberry pi camera module|1| 1960 |
+|Ball bearing|4|400|
+|Camera case|1|350|
+|Screw terminal|150 | 200|
 
 
 
