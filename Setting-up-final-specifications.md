@@ -170,11 +170,11 @@ As per the target specifications, from the above list of processors, Raspberry p
 |----------|-----|
 |Rated voltage|12V|
 |Rated Speed|100 RPM|
-|Rated Torque|16.05 Kg-Cm|
-|Peak Torque|40.10 Kg-Cm|
-|Peak Current|24.3 A|
+|Full (Stall) Load Torque|78 Kg-Cm|
+|Load Current|4A|
+|Stall current|14A|
+|No load current|700mA|
 |Weight|0.5Kg|
-|Length|140 mm|
 
 ***Motor Driver***
 
@@ -198,7 +198,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 |----------|-----|
 |Frame rate |30 FPS|
 |Viewing angle|	43° vertical by 57° horizontal field of view|
-|Resolution|1080|
+|Resolution|1080p|
 |Weight|1.4kg|
 |Depth sensing|512 x 424mm|
 
