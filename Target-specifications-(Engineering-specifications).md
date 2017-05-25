@@ -20,15 +20,14 @@
 |05|Number of wheels|4|
 |06|Motors|4|
 |07|Motor driver|2|
-|08|Motor torque|35 kg cm per motor|
-|09|Motor current per channel|20A|
-|10|Max. speed|0.2 m/s|
-|11|Power supply |24 V|
+|08|Motor torque|78 kg cm per motor|
+|09|Motor current per channel|13A|
+|10|Max. speed|60 RPM|
+|11|Power supply |12 V|
 |12|Maximum obstacle height|100 mm|
 |13|Battery operating time|1.5 hours|
-|14|Display monitor|1|
 |15|Environmental protection|IP67|
-|16|Feedback|Optical encoders|
+|16|Feedback|Rotary encoders|
 |17|Communication|Wi-Fi( robot continuously communicates with operator) |
 |18|It should satisfy DFM and DFA.|-|
 |19|It should pass the test for sustainability.|-|
