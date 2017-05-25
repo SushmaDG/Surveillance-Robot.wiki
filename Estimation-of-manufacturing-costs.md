@@ -1,11 +1,8 @@
 |Components|Supplier|Cost|
 |----------|--------|----|
 |Raspberry pi 3 |Robokits.co.in(http://robokits.co.in/raspberry-pi/raspberry-pi-3-model-b-64bit-quad-core-with-wifi-and-ble)|3317.50 INR|
-|PTZ Camera|-|-|
-|Power supply- Li-po battery 20Ah|Hobbyking.com(https://hobbyking.com/en_us/turnigy-2200mah-3s-20c-lipo-pack.html)|685 INR|
-|Battery charger|Department||
-|IMU SENSOR|ebay(http://www.ebay.in/itm/141887527580?aff_source=Sok-Goog)|1350 INR|
-|Brushless DC motor|robokits.co.in(http://robokits.co.in/motors/dc-geared-motors/mega-torque-planetary-dc-geared-motor-250w-300rpm-18vdc)|5400 INR|
+|IMU SENSOR- GY-85|ebay(http://www.ebay.in/itm/141887527580?aff_source=Sok-Goog)|1350 INR|
+|12v DC Tauren geared motors|robokits.co.in(http://robokits.co.in/motors/dc-geared-motors/mega-torque-planetary-dc-geared-motor-250w-300rpm-18vdc)|5400 INR|
 |Dual motor dc driver|robokits.co.in(http://robokits.co.in/motor-drives/dual-dc-motor-driver-20a)|700INR|
 |Range sensor(GLM 100C)|Department|-|
 |Pneumatic wheels|SP road, Bangalore|1000INR/wheel|
