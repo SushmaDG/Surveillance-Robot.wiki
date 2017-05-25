@@ -96,7 +96,7 @@
 
 [Component testing](Component-testing)
 
-##References
+## References
 
 [Appendix A Individual Contributions](Appendix-A-Individual-Contributions)
 
