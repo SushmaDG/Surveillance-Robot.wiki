@@ -1,6 +1,6 @@
 The cost estimation for the manufactured parts are:
 
-|Part |Method of manufacture|Cost|
+|Part |Manufacturing method|Cost|
 |-----|---------------------|----|
 |Shaft for mounting motor to the wheels|Lathe machine|520|
 |Acrylic block for housing the bearings, acrylic cladding |Laser cutting|2340|
