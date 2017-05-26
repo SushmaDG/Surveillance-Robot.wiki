@@ -9,12 +9,11 @@
 
 **Frame assembly**
 
-
+![frame](https://cloud.githubusercontent.com/assets/22270285/26480446/7029bcaa-41f7-11e7-9fda-a3d27c1f753f.PNG)
 
 **Frame assembly drawing**
 
 ![frame assembly](https://cloud.githubusercontent.com/assets/22270285/26480187/fb5323fe-41f5-11e7-973f-bda4b19c914f.PNG)
-
 
 **Exploded view**
 
