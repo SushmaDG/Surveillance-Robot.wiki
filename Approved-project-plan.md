@@ -87,3 +87,6 @@ Design and build an autonomous surveillance robot for all terrain application. A
 * Design tooling
 * Define quality assurance processes
 
+**Ghantt chart:**
+![gantt](https://cloud.githubusercontent.com/assets/22270285/23690558/90e0862e-03e8-11e7-9373-e510686ad5ea.png)
+
