@@ -110,7 +110,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 <div class="page-break"></div>
 
-***ARDUINO Mega***
+***ARDUINO Mega2560***
 
 |Parameters|Value|
 |----------|-----|
@@ -130,6 +130,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 |Parameters|Value|
 |----------|-----|
+|Voltage| 12V|
 |Capacity|2200 mAh|
 |Constant Discharge|20 C|
 |Peak Discharge (10 sec)|30 C|
