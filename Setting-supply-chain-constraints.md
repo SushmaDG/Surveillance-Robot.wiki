@@ -1,3 +1,5 @@
+**Table 1: Supply chain constraints**
+
 |Sl. No.|Components|Vendor|Quantity|
 |----|----------|------|--------|
 |1. |T-slot aluminium extrusion(30 x 30 mm)| Light metals| 4.57 meters|
