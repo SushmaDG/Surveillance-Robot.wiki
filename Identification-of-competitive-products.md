@@ -2,6 +2,8 @@
 
 Security robot Rover S5 automatically moves along the patrolling route, takes video by its video surveillance system and transmits it from any place of the site. It is possible to modify the route and to set new surveillance positions from the fixed video surveillance center. Robot will do all this automatically. All that remains to the operator is to inspect the video picture obtained from the robot’s cameras. Under such conditions, one operator can accurately control performance of several security robots, patrolling the site along different routes. One operator can control up to 8 robots simultaneously. Typically, 8 robots allow reliable control over up to 20 hectares of protected area. In front of the operator the map of protected site, facility or area will be displayed, indicating location of every of the robots along with video from their cameras.
 
+![security rover](https://cloud.githubusercontent.com/assets/22175791/26480989/9934909e-41fb-11e7-8a5e-398374d024b9.jpg)
+
 
 ### Intruder detection
 
