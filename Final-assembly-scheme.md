@@ -1,14 +1,14 @@
 
 **Assembly Drawing**
 
-![assembly drawing](https://cloud.githubusercontent.com/assets/18259392/20648308/23185202-b4c9-11e6-9667-e0c5194390c7.PNG)
+![assembly drawing](https://cloud.githubusercontent.com/assets/22175791/26487568/a2e49aae-421d-11e7-801b-856b1fd51d21.png)
+
+![frame assembly](https://cloud.githubusercontent.com/assets/22270285/26480187/fb5323fe-41f5-11e7-973f-bda4b19c914f.PNG)
 
 
+**Exploded View**
 
-**Exploded ROS Survo**
-
-![exploded ros survo](https://cloud.githubusercontent.com/assets/18259392/20648276/4cbece0c-b4c8-11e6-8a65-bbcb5b2e2caf.PNG)
-
+![explode](https://cloud.githubusercontent.com/assets/22175791/26487793/9347d8c6-421e-11e7-8df0-31a83e089ce7.PNG)
 
 
 **Wiring Schematic**
