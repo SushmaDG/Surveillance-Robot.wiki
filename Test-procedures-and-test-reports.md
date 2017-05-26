@@ -99,7 +99,7 @@ METHOD:
 
 ![gy87](https://cloud.githubusercontent.com/assets/22270285/23054693/70d2d390-f507-11e6-8c01-f6f042db60d5.png)
 
-
+**Fig 37: IMU GY-87 testing**
  
 RESULT:
 -   3-axis gyroscope, 3-axis accelerometer and magnetometer readings are checked.
@@ -108,6 +108,8 @@ RESULT:
 ### Raspberry pi camera module
 
 ![rpcam2](https://cloud.githubusercontent.com/assets/22270285/24079069/64e349e2-0ca5-11e7-8536-4c80f3b0fc2d.png)
+
+**Fig 38: camera module testing**
 
 Code:
 
