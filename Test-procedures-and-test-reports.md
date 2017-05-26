@@ -10,6 +10,8 @@ The V model is used as a reference for testing and the tests are carried out in
 
 **Test objectives**
 
+***Table 25: Test objectives***
+
 |SL.No.|Components|Criteria|
 |------|----------|--------|
 |1.|Wheels|Suitable for multi terrain applications|
@@ -27,6 +29,8 @@ The V model is used as a reference for testing and the tests are carried out in
 |13.|IMU sensor|Provide proper orientation of the robot|
 
 **Component level  test**
+
+***Table 25: Component level  test***
 
 |SL.No.|Components|Tests|Pass|
 |------|----------|-----|----|
