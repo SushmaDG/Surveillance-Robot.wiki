@@ -95,8 +95,6 @@
 
 [Appendix A Individual Contributions](Appendix-A-Individual-Contributions)
 
-[Appendix B Packaging](Appendix-B-Packaging)
-
 [Appendix C Schematic](Appendix-C-Schematic)
 
 [Appendix D PCB Layout Top and Bottom Copper](Appendix-A-PCB-Layout-Top-and-Bottom-Copper)
