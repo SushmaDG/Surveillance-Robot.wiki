@@ -82,15 +82,6 @@
 
 1. [Summary and Conclusions](Summary-and-Conclusions) 
 
-[Gantt chart](Gantt-chart)
-
-[Test plan](Test-plan)
-
-[Work breakdown Structure](Work-breakdown-Structure) 
-
-[Component specification](Component-specification)
-
-
 ## References
 
 [Appendix A Individual Contributions](Appendix-A-Individual-Contributions)
