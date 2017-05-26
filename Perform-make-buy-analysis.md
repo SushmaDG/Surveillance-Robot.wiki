@@ -22,6 +22,18 @@ A mild steel shaft is used for mounting wheels to the motors. The machining of t
 
 ## Buy
 
+**T-slot aluminium extrusion(30 x 30 mm)**: 4.57 meters
+
+Ordered online from Light metals
+
+Cost: 1044 INR
+
+**T-nuts for aluminium extrusion**
+
+Quantity: 150
+
+Cost: 1800
+
 **Wheels**
 
 Quantity:4
