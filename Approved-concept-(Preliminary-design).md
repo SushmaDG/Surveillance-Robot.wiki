@@ -1,3 +1,5 @@
+***Table 19: Approved concept***
+
 |       |Concept1|Concept2|Concept3|
 |-------|--------|--------|--------|
 |Power supply|Lithium ion battery|Lipo battery|Lead acid battery|
@@ -21,6 +23,8 @@ The total obtained for baseline is 0. If the total obtained is negative for othe
 they are preferred over the baseline concept. In other words, concept with minimum total is
 preferred the most.
 
+***Table 20: Pugh matrix***
+
 |Sl.No.|Criteria|Baseline|Concept 1|Concept 3|
 |------|--------|--------|---------|---------|
 |1.    |Cost -2 |0       |+1       |+1       |
@@ -34,6 +38,8 @@ preferred the most.
 
 
 ## Decision matrix
+
+***Table 21: Decision matrix***
 
 ![decision matrix](https://cloud.githubusercontent.com/assets/22175791/20170400/0834cd8c-a752-11e6-837d-e80e480d90b6.PNG)
 
