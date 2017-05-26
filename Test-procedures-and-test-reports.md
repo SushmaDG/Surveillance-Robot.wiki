@@ -87,7 +87,10 @@ The V model is used as a reference for testing and the tests are carried out in
 * The robot is tested with obstacles to test its effectiveness in obstacle detection. It should detect the objects at least in 10 cm distance.
 * The robot is allowed to send visual data to the master computer by establishing wireless communication and it should be able to send it with minimum delay.
 
-### GY 87
+
+##Testing procedure
+
+1. ### GY 87
 
 METHOD:
 - MPU6050, i2cdevlib, and HMC5883L libraries are added to arduino.
@@ -148,7 +151,7 @@ To play the video:
 
 
 
-## Live video streaming from camera module to web browser
+1. ## Live video streaming from camera module to web browser
 
 The raspberry pi camera module is capable of streaming the live video to another computer. The method is as follows,
 
@@ -158,7 +161,7 @@ The raspberry pi camera module is capable of streaming the live video to another
 
 3. **nc** receives the stream and plays it on the computer.
 
-**Streaming protocol**: MJPG-streamer is a open source streaming server which can easily be compiled on raspberry pi.
+**Streaming protocol**: MJPG-streamer is a open source streaming server which can easily be compiled on raspberry pi.odometry
 
 Following instructions explains the steps to watch the live video streamed from raspberry pi camera on any web browser.
 
@@ -180,4 +183,27 @@ Following instructions explains the steps to watch the live video streamed from 
 We can watch the live video on web browser. In order to watch the video on raspberry pi itself, type **http://localhost:8080** on browser's address bar. To watch the video from another computer, use 
 **http://IP-address:8080**. It is the IP address of raspberry pi, which is **10.4.1.126** in this case.
 
+1. **Raspberry pi 3**:
 
+* The required connections for the board, that is keyboard, display monitor and mouse are connected externally.
+* Instead of the raspbian operating system(the default OS), Ubuntu Mate is installed.
+* Then ROS-kinetic is installed- full-desktop version along with rviz plugins.
+
+1. **Geared DC motors**:
+
+* Motor is first directly connected to 12V Lipo battery and checked if all the motors are running at their specified maximum speed.
+* Then the motors are connected to motor drivers and the battery. Then basic arduino code is dumped to verify the working of motors as well as the drivers.
+
+1. **Motor driver**:
+
+* Initially the drivers are selected based on the maximum current rating of the motor. The driver sed in the project is dual channel and draws maximum of 13A current per channel. 
+* Two motors for each driver is connected, followed by battery and arduino board connections.
+* A basic motor code for arduino is dumped and tested.
+
+1. **Microsoft Kinect Xbox 360**:
+* Initially verify if the power adaptor is connected to kinect sensor.
+* Then connect Xbox to laptop through its USB cable.
+* Run the roscore in terminal.
+* Run `roslaunch openni_launch openni.launch` in another terminal.
+* Open another terminal and run rviz.
+* In Rviz we can visualize the 3D construction of the surrounding.
