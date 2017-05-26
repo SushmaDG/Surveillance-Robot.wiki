@@ -23,7 +23,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
 **Target audience**
 
-- Farmers -  
+- ***Farmers*** -  
 
   A] Business – Agriculture (To detect any intruder who tries to steals the crops or destroy the production)   
 
@@ -33,7 +33,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   D] Geographic location- All over the world
 
-- Industrialist –
+- ***Industrialist*** –
 
   A] Business – Production (To see that if any person enters the restricted area or dangerous environment.)
 
@@ -44,7 +44,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
   D] Geographic location- All over the world
 
 
-- Defense –
+- ***Defence*** –
 
   A] Business – Security (Monitor if any intruder or unauthorized person enters the restricted area)
 
@@ -57,7 +57,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
 <div class="page-break"></div>
 
-- Prison cell-
+- ***Prison cell***-
 
   A] Business – Safety (If any accused person tries to escape from the prison , it can notify the cops about it.)
 
@@ -67,7 +67,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   D] Geographic location- Pakistan, Afghanistan.
 
-- Bank –  
+- ***Bank*** –  
 
   A] Business – Banker (To notify the cops or Bank supervisors if any intruder breaks the bank during non-working time.)
 
@@ -77,7 +77,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   D] Geographic location- Brazil, Iraq
 
-- Natural calamities –
+- ***Natural calamities*** –
 
   A] Business – (Record the video where hazardous calamities occur and human intervention cannot be done.)
 
