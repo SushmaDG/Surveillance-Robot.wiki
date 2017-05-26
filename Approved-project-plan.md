@@ -38,7 +38,7 @@ Design and build an autonomous surveillance robot for all terrain application. A
 
 ### 7. Project work plan
 
-### Phase 1 - Planning
+### Planning
 * Mission statements
 * Articulation of market opportunity
 * Define market segments
@@ -47,7 +47,7 @@ Design and build an autonomous surveillance robot for all terrain application. A
 * Identification of production constraints
 * Setting supply chain constraints
 
-### Phase 2 - Concept development 
+### Concept development 
 
 * List of customer needs
 * Identification of lead users
@@ -60,7 +60,7 @@ Design and build an autonomous surveillance robot for all terrain application. A
 * Estimation of manufacturing costs
 * Assessment of production feasibility
 
-### Phase 3 - System level design
+### System level design
 
 * Develop plans for production options and extended
 * Product family if required
@@ -71,7 +71,7 @@ Design and build an autonomous surveillance robot for all terrain application. A
 * Perform make-by analysis
 * Define final assembly scheme
 
-### Phase 4 - Detailed design
+### Detailed design
 
 * Develop marketing plan
 * Design for X
