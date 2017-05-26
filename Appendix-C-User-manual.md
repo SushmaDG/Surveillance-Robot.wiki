@@ -15,6 +15,8 @@ Steps for hardware setup:
 
 1. Charge the 12V battery for 2 hours (on full drain).
 
+![image](https://cloud.githubusercontent.com/assets/22270285/26481048/ef30eba0-41fb-11e7-895d-9fb06e8640e6.png)
+
 2. Connect the USB cables to the USB ports to connect raspberry pie and arduino.
 
 3. Connect the Microsoft Kinect Xbox 360 to one of the USB ports.
