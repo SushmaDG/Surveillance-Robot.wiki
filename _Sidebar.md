@@ -64,8 +64,6 @@
 
 1. [Marketing plan](Marketing-plan)
 
-1. [Part geometry](Part-geometry)
-
 1. [Final Bill of materials](Final-Bill-of-materials)
 
 1. [Design for X](Design-for-X)
