@@ -55,6 +55,8 @@
 
 ### Processor
 
+**Table 6: Processor specifications**
+
 |Processor list|Architecture|Power rating|Memory(RAM)|Speed|Communication|Interface|Video out|No. of cores|
 |--------------|------------|------------|-----------|-----|-------------|---------|---------|------------|
 |Raspberry pi2 Model B|ARM Cortex A7|600mA(4W)|512MB|900 MHz|Wifi, Ethernet|(40 GPIOs), CSI, DSI UART, I2c, SPI, I2S audio, 3V3, 5v, ground|HDMI, composite video (PAL and NTSC)|4|
@@ -84,6 +86,8 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Model specifications***
 
+***Table 7: Model specifications***
+
 |Parameters|Value|
 |----------|-----|
 |CPU|ARMv8 BCM2837 64bit Quad-Core Processor|
@@ -94,6 +98,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Technical specifications***
 
+***Table 8: Technical specifications***
 |Parameters|value|
 |----------|-----|
 |USB ports|4|
@@ -112,6 +117,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***ARDUINO Mega2560***
 
+***Table 9: Arduino specifications***
 |Parameters|Value|
 |----------|-----|
 |Input Voltage|7-12 V|
@@ -128,6 +134,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 * Li-Po Battery
 
+***Table 10: Battery specifications***
 |Parameters|Value|
 |----------|-----|
 |Voltage| 12V|
@@ -142,6 +149,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 * Dynam Supermate DC6 DC Multi Function Balance Charger/Discharger
 
+***Table 11: Charger specifications***
 |Parameters|Value|
 |----------|-----|
 |Charge rate|0.1 A - 5.0 A|
@@ -155,6 +163,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 * GY-87  Sensor Modules 9 Axis Sensor Module
 
+***Table 12: IMU specifications***
 |Parameters|Value|
 |----------|-----|
 |Chip|ITG3205 + ADXL345 + HMC5883L|
@@ -166,6 +175,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 * 12v DC Tauren Gear Motor
 
+***Table 13: Motor specifications***
 |Parameters|Value|
 |----------|-----|
 |Rated voltage|12V|
@@ -180,6 +190,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 * DUAL DC MOTOR DRIVER 13A
 
+***Table 14: Motor driver specifications***
 |Parameters|Value|
 |----------|-----|
 |Voltage|5-25V|
@@ -194,6 +205,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 * Microsoft Xbox 360 Kinect Sensor	
 
+***Table 15: Kinect specifications***
 |Parameters|Value|
 |----------|-----|
 |Frame rate |30 FPS|
@@ -205,6 +217,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 
 ***Raspberry Pi camera module***
 
+***Table 16: Raspberry pi camera module specifications***
 |Parameters|Value|
 |----------|-----|
 |Weight|32 g|
@@ -215,6 +228,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 ***Rotary encoder***
 * 3 pin connector
 
+***Table 17: Rotary encoder specifications***
 |Parameters|Value|
 |----------|-----|
 |Resolution|30|
