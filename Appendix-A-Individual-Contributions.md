@@ -1,3 +1,5 @@
+***Table 27: Individual contributions***
+
 |Team members|Contribution|
 |-----------------|-------------------|
 |Sushma D.G|1. ROS program integration with electronics hardware 2. Hardware schematics 3.Video transmission 4. Final testing and documentation|
