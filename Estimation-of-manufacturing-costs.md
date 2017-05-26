@@ -1,6 +1,6 @@
 The cost estimation for the manufactured parts are:
 
-|Components|Quantity|Cost(INR)|
+|Components|Quantity|Total Cost(INR)|
 |----------|--------|----|
 |Shaft for mounting motor to the wheels|4|520|
 |Acrylic block for housing the bearings, acrylic cladding |-|2340|
@@ -10,7 +10,7 @@ The cost estimation for the manufactured parts are:
 |IMU SENSOR- GY-87|1|990 |
 |12v DC Tauren geared motors|4|6800 |
 |Dual motor dc driver|2|700|
-|Pneumatic wheels|4|1000/wheel|
+|Pneumatic wheels|4|4000|
 |Arduino Mega2560|1|900|
 |T-slot Aluminium extrusion(30 x 30mm)| |1044 |
 |Angle brackets| 30| |
