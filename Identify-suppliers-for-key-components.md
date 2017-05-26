@@ -1,4 +1,4 @@
-***Table 22: Supplier for key components ***
+***Table 22: Supplier for key components***
 
 |Sl. No.|Components|Vendor|Quantity|
 |----|----------|------|--------|
