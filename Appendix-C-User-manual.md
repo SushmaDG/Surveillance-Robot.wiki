@@ -54,15 +54,42 @@ The Kinect sensor can be moved manually to observe the 3D reconstruction or can 
 ## System failures:
 
 1.	If the system shows any unusual behavior, press the indicated emergency stop button to prevent any damage.
-2.	The battery is provided with the sensor to continuously test the voltage level and it provides sound indication when it reaches specified value. The battery has to be disconnected and charged as soon as the indicator is ON.
+
+2.	The battery is provided with the sensor to continuously test the voltage level and it provides sound indication 
+when it reaches specified value. The battery has to be disconnected and charged as soon as the indicator is ON.
+
 3.	If the motor fails:
-            * Check the battery voltage using voltage level sensor.
-            * Check the power ON switch.
-            * If there are no issues with battery and switch, the motor drivers have to be checked and have to be replaced if necessary.
+
+ * Check the battery voltage using voltage level sensor.
+ * Check the power ON switch.
+ * If there are no issues with battery and switch, the motor drivers have to be checked and have to be replaced if necessary.
+
 4.	Functional failure- navigation: 
-            * Re-install the packages from github.
-            * Contact for technical support if necessary.
+
+   * Re-install the packages from github.
+   * Contact for technical support if necessary.
+
         Functional failure- video transmission: 
-            * Check for the IP - address
+
+   * Check for the IP - address
+
+## Precautionary measures for Lithium-polymer battery:
+
+1.	NEVER leave the charging battery unattended.
+
+2.	NEVER let the charger discharge below 3.0V.
+
+3.	Safest charge rate -1C (Capacity of battery in Amperes)
+
+4.	Be sure that correct polarity is observed when connecting battery packs to charger.
+
+5.	NEVER charge inside the robot.
+
+6.	NEVER charge it near flammable items.
+
+7.	Keep the battery away from children and pets.
+
+8.	Must be charged and stored in a fire safe container.
+
 
 
