@@ -2,3 +2,5 @@
 
 
 <div class="page-break"></div>
+
+**Fig 12. : Extended product family tree**
