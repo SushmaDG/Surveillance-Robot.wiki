@@ -64,5 +64,6 @@ knowledge of what works by updating in-house design guidelines
 
 ![environmental impact comparison](https://cloud.githubusercontent.com/assets/22270285/20640354/b4e2f3ea-b401-11e6-840a-4030fa0bc1cb.PNG)
 
+**Fig 21: Sustainability report**
 
 <div class="page-break"></div>
