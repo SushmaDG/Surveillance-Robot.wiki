@@ -85,3 +85,5 @@ Market analysis is important to know the availability of the required product, c
 **Product Architecture**
 
 ![product architecture](https://cloud.githubusercontent.com/assets/22175791/19837183/5db5a752-9eda-11e6-80da-d5f0bb3d5e00.png)
+
+**Fig 1.: Product architecture V1.0**
