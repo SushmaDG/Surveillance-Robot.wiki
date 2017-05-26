@@ -8,7 +8,7 @@
 
 **Version 2**
 
-![screenshot from 2016-11-03 17-41-44](https://cloud.githubusercontent.com/assets/22175791/19965574/a4b2020c-a1ed-11e6-8106-10f4b8ca2233.png)
+![architecture 2](https://cloud.githubusercontent.com/assets/22175791/26492724/4536335c-4233-11e7-88aa-289e3409d88c.png)
 
 **Fig 14: Product architecture v2**
 
