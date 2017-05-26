@@ -14,6 +14,8 @@
 
 <div class="page-break"></div>
 
+**Table 4: Target specifications**
+
 |SL.No.|Needs|Metric|Units|
 |------|-----|------|-----|
 |01|External dimensions (LxBxH)|600 x 500 x 300|mm|
