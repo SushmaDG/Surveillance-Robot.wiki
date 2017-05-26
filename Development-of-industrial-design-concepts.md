@@ -15,6 +15,9 @@
 
 ![finalassembly](https://cloud.githubusercontent.com/assets/22270285/20642835/06a00234-b440-11e6-872c-fb4a167f7f1b.JPG)
 
+**Version 4.0**
 
-**Design finalisation:**
-Version 5 is selected as the final design since it fulfills all the design specifications.The design is finalised considering all the requirements,cost,manufacturability and aesthetics. Version 2 and version 3 posses suspensions which is not necessary for the design application.Hence, those designs are eliminated. Among other 3 designs, version 5 satisfies all the criterias comparatively, and hence it is finalised.   
+![assembly](https://cloud.githubusercontent.com/assets/22175791/26487426/1873dc18-421d-11e7-8eb0-8179a23b82ee.png)
+
+**Design finalization:**
+Version 4 is selected as the final design since it fulfills all the design specifications.The design is finalized considering all the requirements, cost, manufacturability and aesthetics. Version 1 and version 2 posses suspensions which is not necessary for the design application.Hence, those designs are eliminated. Among all the 4 designs, version 4 satisfies all the criteria comparatively, and hence it is finalized.   
