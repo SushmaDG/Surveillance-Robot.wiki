@@ -26,7 +26,15 @@ A mild steel shaft is used for mounting wheels to the motors. The machining of t
 
 Ordered online from Light metals
 
-Cost: 1044 INR
+Cost:  INR
+
+**Angle brackets**
+
+Ordered online from Light metals
+
+Quantity: 36
+
+Cost: 1044INR
 
 **T-nuts for aluminium extrusion**
 
