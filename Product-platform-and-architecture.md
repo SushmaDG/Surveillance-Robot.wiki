@@ -20,13 +20,13 @@ We define a platform as the collection of assets that are shared by a set of pro
 
 2. Surveillance camera
 
-3. Mode of data transmission (antenna)
+3. Mode of data transmission
 
 4. Display device
 
 5. Wheels
 
-6. Optical encoders
+6. Rotary encoders
 
 7. Motors
 
@@ -35,8 +35,6 @@ We define a platform as the collection of assets that are shared by a set of pro
 9. Range sensor
 
 10. Material for robot body
-
-11. Identity tag
 
 12. Power Supply
 
