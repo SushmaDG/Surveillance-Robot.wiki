@@ -6,6 +6,8 @@
 
 <div class="page-break"></div>
 
+**Table 5: Conceptual design**
+
 |       |Concept1|Concept2|Concept3|
 |-------|--------|--------|--------|
 |Power supply|Lithium ion battery|Lipo battery|Lead acid battery|
