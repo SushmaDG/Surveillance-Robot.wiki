@@ -9,5 +9,11 @@
 
 **Frame assembly**
 
+![frame assembly](https://cloud.githubusercontent.com/assets/22270285/26480187/fb5323fe-41f5-11e7-973f-bda4b19c914f.PNG)
+
+**Frame assembly drawing**
+
+
+
 **Exploded view**
 
