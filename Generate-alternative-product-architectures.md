@@ -18,6 +18,6 @@
 
 ![architecture v1](https://cloud.githubusercontent.com/assets/22175791/20639589/dbefa424-b3ed-11e6-8baf-0ea2f1253e16.png)
 
-**Fig 14: Product architecture v3**
+**Fig 15: Product architecture v3**
 
 <div class="page-break"></div>
