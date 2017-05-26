@@ -13,7 +13,7 @@ Surveillance is the most required infrastructure in various fields such as, powe
 
 * It should continuously roam around the premises and transmit the visual data to central monitoring station.
 
-* It should also be able to detect authorized person passing by.
+* It should also send the live video to the operator station, as it navigates around the premesis.
 
 **Primary Deliverables**
 
