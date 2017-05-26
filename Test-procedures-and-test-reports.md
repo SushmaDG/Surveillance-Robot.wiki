@@ -30,7 +30,7 @@ The V model is used as a reference for testing and the tests are carried out in
 
 **Component level  test**
 
-***Table 25: Component level  test***
+***Table 26: Component level  test***
 
 |SL.No.|Components|Tests|Pass|
 |------|----------|-----|----|
