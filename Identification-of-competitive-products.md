@@ -4,6 +4,7 @@ Security robot Rover S5 automatically moves along the patrolling route, takes vi
 
 ![security rover](https://cloud.githubusercontent.com/assets/22175791/26480989/9934909e-41fb-11e7-8a5e-398374d024b9.jpg)
 
+**Fig 2. : Security Rover S5**
 
 ### Intruder detection
 
