@@ -29,6 +29,8 @@ and complexity.
 
 ## Design for Reliability
 
+***Table 24: Design for Reliability***
+
 |Components|Cause for failure|
 |----------|-----------------|
 |Raspberry pi 3 |1. Inadequate power supply 2. Maximum power consumption |
