@@ -12,9 +12,9 @@ The cost estimation for the manufactured parts are:
 |Dual motor dc driver|2|700|
 |Pneumatic wheels|4|1000/wheel|
 |Arduino Mega2560|1|900|
-|T-slot Aluminium extrusion(30 x 30mm)| | |
+|T-slot Aluminium extrusion(30 x 30mm)| |1044 |
 |Angle brackets| 30| |
-|T-nuts for aluminium extrusion|150| |
+|T-nuts for aluminium extrusion|150|1800 |
 |Raspberry pi camera module|1| 1960 |
 |Ball bearing|4|400|
 |Camera case|1|350|
