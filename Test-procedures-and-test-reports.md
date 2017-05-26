@@ -189,18 +189,18 @@ We can watch the live video on web browser. In order to watch the video on raspb
 * Instead of the raspbian operating system(the default OS), Ubuntu Mate is installed.
 * Then ROS-kinetic is installed- full-desktop version along with rviz plugins.
 
-##Geared DC motors
+## Geared DC motors
 
 * Motor is first directly connected to 12V Lipo battery and checked if all the motors are running at their specified maximum speed.
 * Then the motors are connected to motor drivers and the battery. Then basic arduino code is dumped to verify the working of motors as well as the drivers.
 
-##Motor driver
+## Motor driver
 
 * Initially the drivers are selected based on the maximum current rating of the motor. The driver sed in the project is dual channel and draws maximum of 13A current per channel. 
 * Two motors for each driver is connected, followed by battery and arduino board connections.
 * A basic motor code for arduino is dumped and tested.
 
-##Microsoft Kinect Xbox 360
+## Microsoft Kinect Xbox 360
 
 * Initially verify if the power adaptor is connected to kinect sensor.
 * Then connect Xbox to laptop through its USB cable.
@@ -209,14 +209,24 @@ We can watch the live video on web browser. In order to watch the video on raspb
 * Open another terminal and run rviz.
 * In Rviz we can visualize the 3D construction of the surrounding.
 
-##Rotary encoder
+## Rotary encoder
 
 * Connect the three pin encoder to arduino.
 * Run and test the example code of the encoder.
 
-##Arduino shield testing
+## Arduino shield testing
 
 * Initially verify the connectivity of all the copper tracks using multimeter.
 * Place the shield on arduino properly.
 * Connect all the components(IMU, rotary encoders and motor drivers) and the battery.
 * Run the arduino code and verify if all the peripherals are giving proper values.
+
+## Encoder PCB
+
+* Test the connectivity of the copper tracks on the PCB.
+* Connect the encoder to arduino and test by dumping the arduino code.
+
+## IMU PCB
+
+* Test the connectivity of the copper tracks on the PCB.
+* Connect the IMU sensor to arduino and test by dumping the arduino code.
