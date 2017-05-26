@@ -1,22 +1,17 @@
 ## Make
 
-**Shaft for mounting wheels to the motors**
+**Wheel Shaft**
 
 A mild steel shaft is used for mounting wheels to the motors. The machining of the four shafts according to the required length and diameter is done in Lathe machine.
 
-**Acrylic cladding and block for housing the ball bearings**
-
+**Robot body**
+The frame cover is manufactured by laser cutting of the acrylic sheets.
 
 **Motor clamps**
-
-
+Aluminium sheet bending
 
 **Gears**
-
-
-
-**PCB Shield**
-
+3D printing
 
 <div class="page-break"></div>
 
