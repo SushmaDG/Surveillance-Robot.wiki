@@ -5,6 +5,7 @@ assurance focusing on various criterias.
 
 ![quality assuarance](https://cloud.githubusercontent.com/assets/22175791/20644705/d7a8d6f2-b464-11e6-897e-cd4ac580e095.png)
 
+**Fig 36: Improvement Life cycle**
 
 <div class="page-break"></div>
 
