@@ -12,18 +12,18 @@
 * Surveillance is the monitoring of behavior, activities, change in the environment, usually for the people for the purpose of influencing, manipulating. Many intelligent systems are built to carry out this task, especially in tactical operations. They vary in models, designs as per the application requirements. These are also under scope in both indoor and outdoor environments. 
 
 ### 2. PROBLEM STATEMENT
-Design and build an autonomous surveillance robot for outdoor, all terrain application. It should be able to detect the intruder and send continuous data to the user to monitor the given environment.
+Design and build an autonomous surveillance robot for all terrain application. As the robot navigates in the premises, it should be able to continuously send the visual information of the surrounding to the central monitoring station.
 
 ### 3. Project objectives
 
 * The surveillance robot should be built for outdoor environment and all terrain condition.
-* It should be autonomous and hence be able to travel in the given field by mapping and localizing itself.
+* It should be autonomous and hence be able to travel in the given field by mapping and localising itself.
 * It should provide the visual data of the environment continuously and one should be able to access the data with minimum possible delay.
 
 ### 4. Desired impact and outcome of the project
 
 * The project provides an extendable platform which is developed with various features as per the objectives and further it can be developed for any specific applications. 
-* Since the surveillance robot is extensively used in the tactic fields, it positively affects areas of defense and security. This acts as a vigilance device that monitors the behavior of the surroundings.
+* Since the surveillance robot is extensively used in the tactic fields, it positively affects areas of defence and security. This acts as a vigilance device that monitors the behaviour of the surroundings.
 
 ### 5. Risk management plan
 * Since the system demands high input power, the selection of the power source, power management and distribution should be carefully carried on. 
