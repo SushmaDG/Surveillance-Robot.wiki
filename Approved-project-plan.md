@@ -55,6 +55,10 @@ Design and build an autonomous surveillance robot for all terrain application. A
 * Target specifications
 * Investigation of feasibility of product concepts
 * Development of industrial design concepts
+* Packaging Design Considerations 
+* Schematic Design Considerations
+* PCB Layout Design Considerations
+* Software Design Considerations
 * Build and test experimental prototypes
 * Setting up final specifications
 * Estimation of manufacturing costs
