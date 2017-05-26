@@ -1,5 +1,7 @@
 The cost estimation for the manufactured parts are:
 
+***Table 18: Manufacturing costs***
+
 |Components|Quantity|Total Cost(INR)|
 |----------|--------|----|
 |Shaft for mounting motor to the wheels|4|520|
